@@ -11,6 +11,9 @@ It's a simple website with no complicated setup. There's nothing to install, and
 | File / folder | What it is |
 |---|---|
 | `index.html` | The home page (brand story, values, product list) |
+| `compare.html` | Honest side-by-side comparison with Tiger Balm, Biofreeze, Icy Hot, Penetrex and others |
+| `why-geevo-costs-39.html` | "Why does Geevo cost $39.99?" explainer |
+| `customer-stories.html` | Customer video reviews (add videos only with the customer's permission) |
 | `products/pain-balm.html` | The Pain Balm product page (photos, ingredients, "Shop on Amazon" button) |
 | `style.css` | All colors, fonts and layout for every page |
 | `gallery.js` | Makes the product photo gallery swipeable |
